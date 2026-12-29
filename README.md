@@ -1,6 +1,6 @@
-<p align="center"><a><img src="./center.png" width="100%" alt="Lucifer 的宝可梦口腔中心"></a></p>
+<p align="center"><picture><img src="./center.png" width="100%" alt="Lucifer 的宝可梦口腔中心"></picture></p>
 
-<h1 align="center"><a><img src="./pikachu.png" width="42" align="center" alt="皮卡丘"></a> 正畸声呐 OrthoSonar <a><img src="./eevee.png" width="42" align="center" alt="伊布"></a></h1>
+<h1 align="center"><picture><img src="./pikachu.png" width="42" align="center" alt="皮卡丘"></picture> 正畸声呐 OrthoSonar <picture><img src="./eevee.png" width="42" align="center" alt="伊布"></picture></h1>
 
 <p align="center"><strong>以「微笑雕刻」的临床与运营经验为基础，为正畸医生打造 AI Agent</strong><br>Orthodontic Ontology AI Agent</p>
 
@@ -14,7 +14,7 @@
 
 ## 正畸声呐怎样支持一家门诊
 
-<a><img align="right" src="./orthosonar.png" width="142" alt="正畸声呐 OrthoSonar"></a>
+<picture><img align="right" src="./orthosonar.png" width="142" alt="正畸声呐 OrthoSonar"></picture>
 
 **算力易得，唯实战心法难求。**
 
@@ -56,4 +56,4 @@
 
 如果你是正畸医生、门诊运营者或开发者，欢迎[带一个具体问题来交流](https://github.com/LuciferDentalAI/LuciferDentalAI/issues)。请用虚构案例，别上传真实病历、录音或患者照片。
 
-<p align="center"><a><img src="./friends.svg" width="204" alt="妙蛙种子、小火龙和杰尼龟"></a></p>
+<p align="center"><picture><img src="./friends.svg" width="204" alt="妙蛙种子、小火龙和杰尼龟"></picture></p>
