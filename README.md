@@ -1,10 +1,10 @@
-![Evan · Dental Operations × Applied AI](./evan.svg)
+![宝可梦口腔中心 · 海边诊所](./center.png)
 
-## 你好，我是 Evan
+<h2 align="center"><img src="./pikachu.png" width="46" align="center" alt="皮卡丘"> Lucifer 的宝可梦口腔中心 <img src="./eevee.png" width="46" align="center" alt="伊布"></h2>
 
-我做口腔门诊运营，也在探索 AI 怎样帮同事少翻几份记录、少漏一件待办。
+你好，我是 Lucifer。我做口腔门诊运营，也在探索 AI 怎样帮同事少翻几份记录、少漏一件待办。
 
-比如明早有位患者来复诊，接诊前最想知道的往往就三件事。**上次谈了什么？这次要做什么？还有什么没确认？** 我把这些日常问题拆成可以反复用的步骤，分享其中的工具和判断方法。
+明早有位患者来复诊，你会先看什么？我通常先找三个答案。**上次谈了什么？这次要做什么？还有什么没确认？** 这里记录我怎样把这些问题拆成可复用的步骤。
 
 ### 我在做什么
 
@@ -31,4 +31,6 @@
 
 ### 一起交流
 
-你在门诊里最想省掉哪个重复步骤？欢迎在主页仓库的 Issues 里聊聊。请用虚构案例，别贴真实病历、患者照片或联系方式。
+你在门诊里最想省掉哪个重复步骤？欢迎在[主页仓库的 Issues](https://github.com/LuciferDentalAI/LuciferDentalAI/issues) 里聊聊。请用虚构案例，别贴真实病历、患者照片或联系方式。
+
+<p align="center"><a href="https://www.pokemon.co.jp/ex/dungeonDX/icon/"><img src="./friends.svg" width="204" alt="妙蛙种子、小火龙和杰尼龟 · 宝可梦官方图标"></a></p>
