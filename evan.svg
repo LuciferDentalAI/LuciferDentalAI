@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="244" viewBox="0 0 1080 244" role="img" aria-labelledby="title">
+<title id="title">Evan — Dental Operations × Applied AI</title>
+<defs>
+  <linearGradient id="bg" x2="100%" y2="25%"><stop stop-color="#081e30"/><stop offset=".58" stop-color="#0d3546"/><stop offset="1" stop-color="#0c595a"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.2" fill="#9cffe6" opacity=".28"/></pattern>
+  <path id="molar" d="M0 -60 C-44 -79 -84 -62 -70 -11 C-67 1 -56 13 -52 35 C-48 55 -43 79 -31 79 C-16 79 -21 22 0 22 S16 79 31 79 C43 79 48 55 52 35 C56 13 67 1 70 -11 C84 -62 44 -79 0 -60Z"/>
+</defs>
+<rect width="1080" height="244" rx="20" fill="url(#bg)"/>
+<rect x="540" width="528" height="244" fill="url(#grid)"/>
+<g transform="translate(841 120)" stroke="#8affe2" fill="none">
+<g opacity=".27"><circle r="105"/><circle r="132"/><circle r="160"/><circle r="192"/></g>
+<g stroke-linecap="round" stroke-linejoin="round">
+<use href="#molar" fill="#113f4c" stroke="#ccfff4" stroke-width="4.5"/>
+<path d="M-30 -27 Q-9 -11 16 -27" stroke-width="4"/>
+<path d="M-230 26H-153L-122 -5H-84M44 -23H112L151 -62H214M19 2H121L159 40H233" stroke-width="2.6"/>
+<g stroke-width="3" fill="#0b3f49"><circle cx="-230" cy="26" r="6"/><circle cx="214" cy="-62" r="6"/><circle cx="44" cy="-23" r="5"/><circle cx="19" cy="2" r="5"/></g>
+<g fill="#acf8b7" stroke="none"><circle cx="-84" cy="-5" r="5"/><circle cx="159" cy="40" r="6"/><circle cx="-122" cy="-5" r="5"/><circle cx="112" cy="-23" r="5"/></g></g></g>
+<g font-family="Helvetica Neue,Helvetica,Arial,sans-serif">
+<text x="55" y="131" font-size="110" font-weight="700" fill="#f5fffc" letter-spacing="-4">Evan<tspan fill="#87f5cc">.</tspan></text>
+<text x="61" y="190" font-size="30" font-weight="500" fill="#b0f6e4" letter-spacing=".6">Dental Operations × Applied AI</text>
+</g>
+</svg>
